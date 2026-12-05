@@ -1,0 +1,11 @@
+{"ts":"2026-11-10T06:00:00","machine":5,"char":"a","sg":2.0,"value":true}
+{"ts":5,"machine":"M","char":"a","value":1}
+{"ts":"2026-11-10T06:00:00","machine":"M","char":"a","sg":0.0,"value":1}
+[1]
+{bad
+{"ts":"2026-11-10T06:00:00","machine":1.5,"char":"a","value":NaN}
+{"ts":"2026-11-10T06:00:00","machine":1e20,"char":"a","value":[1,"x"]}
+{"ts":"2026-11-10T06:00:09","machine":1e20,"char":"a","value":"2"}
+{"timestamp":"2026-11-10T06:00:10","machine":"M","characteristic":"b","subgroup":"4","value":12}
+{"ts":"2026-11-10T06:00:11","machine":"M","char":"b","value":null}
+{"ts":"2026-11-10T06:00:12","machine":"M","char":"b","value":1.5e300}

@@ -1,0 +1,1 @@
+error: BASE001 baseline 20 needs 20 periods, found 1

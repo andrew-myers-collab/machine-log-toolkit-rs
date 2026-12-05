@@ -1,0 +1,2 @@
+attr p  periods 30  baseline 20  p-bar 0.0504587
+  ATT1 at P25  p 0.197674  UCL 0.121269

@@ -1,0 +1,196 @@
+{
+  "schema": "mlt-capability/1",
+  "source": "presses.jsonl",
+  "baseline": 20,
+  "characteristics": [
+    {
+      "name": "bore_mm",
+      "type": "xbar-r",
+      "subgroup_size": 2,
+      "n": 30,
+      "limits": {
+        "x": {
+          "cl": 12.001134225,
+          "ucl": 12.010947731,
+          "lcl": 11.991320718999999
+        },
+        "r": {
+          "cl": 0.005219949999999774,
+          "ucl": 0.01705357664999926,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.00462761524822675,
+      "spec": {
+        "lsl": 11.98,
+        "usl": 12.02,
+        "target": 12.0
+      },
+      "capability": {
+        "mean": 12.000918383333333,
+        "cp": 1.4406268259274833,
+        "cpk": 1.3744744426032351,
+        "pp": 1.7331119190644848,
+        "ppk": 1.6535288640009607
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL2",
+          "first_index": 1,
+          "run_length": 12,
+          "side": "lower"
+        },
+        {
+          "rule": "NEL6",
+          "index": 22,
+          "side": "upper"
+        }
+      ]
+    },
+    {
+      "name": "wall_mm",
+      "type": "xbar-r",
+      "subgroup_size": 5,
+      "n": 40,
+      "limits": {
+        "x": {
+          "cl": 2.99986372,
+          "ucl": 3.0079339305,
+          "lcl": 2.9917935095
+        },
+        "r": {
+          "cl": 0.013986499999999968,
+          "ucl": 0.02956746099999993,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.006013112639724836,
+      "spec": {
+        "lsl": 2.96,
+        "usl": 3.04,
+        "target": 3.0
+      },
+      "capability": {
+        "mean": 3.000290495,
+        "cp": 2.2173762795076275,
+        "cpk": 2.2012728614497505,
+        "pp": 1.9074520852849455,
+        "ppk": 1.8935994529470848
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL4",
+          "first_index": 1,
+          "run_length": 26,
+          "side": null
+        },
+        {
+          "rule": "NEL8",
+          "first_index": 7,
+          "run_length": 8,
+          "side": null
+        },
+        {
+          "rule": "NEL4",
+          "first_index": 26,
+          "run_length": 15,
+          "side": null
+        },
+        {
+          "rule": "NEL1",
+          "index": 30,
+          "side": "upper"
+        },
+        {
+          "rule": "WE1R",
+          "index": 35,
+          "side": null
+        }
+      ]
+    },
+    {
+      "name": "shaft_mm",
+      "type": "xbar-r",
+      "subgroup_size": 2,
+      "n": 30,
+      "limits": {
+        "x": {
+          "cl": 10.0200654,
+          "ucl": 10.030994592,
+          "lcl": 10.009136208
+        },
+        "r": {
+          "cl": 0.00581340000000008,
+          "ucl": 0.01899237780000026,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.00515372340425539,
+      "spec": {
+        "lsl": 9.97,
+        "usl": 10.03,
+        "target": 10.0
+      },
+      "capability": {
+        "mean": 10.020140833333333,
+        "cp": 1.9403447208173537,
+        "cpk": 0.6376727331108556,
+        "pp": 3.1166255487520362,
+        "ppk": 1.0242443574246236
+      },
+      "flags": [
+        "CAP002"
+      ],
+      "rule_hits": [
+        {
+          "rule": "NEL7",
+          "first_index": 1,
+          "run_length": 30,
+          "side": null
+        }
+      ]
+    },
+    {
+      "name": "length_mm",
+      "type": "xbar-r",
+      "subgroup_size": 2,
+      "n": 30,
+      "limits": {
+        "x": {
+          "cl": 100.000657825,
+          "ucl": 100.157357799,
+          "lcl": 99.84395785100001
+        },
+        "r": {
+          "cl": 0.08335104999999884,
+          "ucl": 0.2723078803499962,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.07389277482269402,
+      "spec": {
+        "lsl": 99.5,
+        "usl": 100.5,
+        "target": 100.0
+      },
+      "capability": {
+        "mean": 100.00022201666667,
+        "cp": 2.2555204763467596,
+        "cpk": 2.254518950071236,
+        "pp": 3.6570472940483567,
+        "ppk": 3.6554234431482064
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL7",
+          "first_index": 1,
+          "run_length": 30,
+          "side": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+parse bad_lines.csv --out records.csv

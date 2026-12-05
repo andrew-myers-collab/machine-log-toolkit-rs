@@ -1,0 +1,17 @@
+bore_mm  type X-bar/R  n 30  Cp 1.441  Cpk 1.374  NEL2 from 1 (run 12)  NEL6 at 22
+  X-bar CL 12.0011  UCL 12.0109  LCL 11.9913
+  R     CL 0.00521995  UCL 0.0170536  LCL 0
+  subgroup size 2  sigma_within 0.00462762  mean 12.0009  Pp 1.733  Ppk 1.654
+wall_mm  type X-bar/R  n 40  Cp 2.217  Cpk 2.201  WE1R at 35  NEL1 at 30  NEL4 from 1 (run 26)  NEL4 from 26 (run 15)  NEL8 from 7 (run 8)
+  X-bar CL 2.99986  UCL 3.00793  LCL 2.99179
+  R     CL 0.0139865  UCL 0.0295675  LCL 0
+  subgroup size 5  sigma_within 0.00601311  mean 3.00029  Pp 1.907  Ppk 1.894
+shaft_mm  type X-bar/R  n 30  Cp 1.940  Cpk 0.638  NEL7 from 1 (run 30)  CAP002
+  X-bar CL 10.0201  UCL 10.031  LCL 10.0091
+  R     CL 0.0058134  UCL 0.0189924  LCL 0
+  subgroup size 2  sigma_within 0.00515372  mean 10.0201  Pp 3.117  Ppk 1.024
+length_mm  type X-bar/R  n 30  Cp 2.256  Cpk 2.255  NEL7 from 1 (run 30)
+  X-bar CL 100.001  UCL 100.157  LCL 99.844
+  R     CL 0.083351  UCL 0.272308  LCL 0
+  subgroup size 2  sigma_within 0.0738928  mean 100  Pp 3.657  Ppk 3.655
+rejected lines: 0

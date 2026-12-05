@@ -1,0 +1,4 @@
+format jsonl  records 3  rejected 8
+  a  1
+  b  2
+wrote records.csv

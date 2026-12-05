@@ -1,0 +1,11 @@
+line 2: LOG002 value 'abc' is not a number
+line 3: LOG004 subgroup 0 is not a positive integer
+line 4: LOG004 subgroup 'x' is not a positive integer
+line 9: LOG003 timestamp '2026-02-30' is not ISO 8601
+line 14: LOG002 value 'inf' is not finite
+line 15: LOG004 subgroup '1.5' is not a positive integer
+line 16: LOG004 expected 5 fields, found 6
+line 18: LOG001 field 'machine' missing
+line 19: LOG005 duplicate of machine M01, a,b, 2026-11-10T06:00:06
+line 20: LOG003 timestamp '2026-11-10T25:00' is not ISO 8601
+line 21: LOG003 timestamp '2026-11-10T06:00:08+24:00' is not ISO 8601

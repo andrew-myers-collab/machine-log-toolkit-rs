@@ -1,0 +1,21 @@
+bore_mm  type I-MR  n 60  Cp 1.627  Cpk 1.553  WE1 at 30  WE2 at 37  WE3 at 44  WE4 from 50 (run 8)  NEL1 at 30  NEL4 from 1 (run 26)  NEL5 at 37  NEL6 at 44  NEL7 from 1 (run 29)  NEL7 from 45 (run 16)
+  I     CL 11.9999  UCL 12.0122  LCL 11.9876
+  MR    CL 0.00462092  UCL 0.0150965  LCL 0
+  subgroup size 1  sigma_within 0.00409656  mean 12.0009  Pp 1.733  Ppk 1.654
+  assumptions  AD* 2.53  r1 0.16  DAT001
+wall_mm  type X-bar/S  n 40  Cp 1.969  Cpk 1.955  WE1 at 30  WE1S at 35  NEL1 at 30  NEL4 from 1 (run 26)  NEL4 from 26 (run 15)
+  X-bar CL 2.99995  UCL 3.00903  LCL 2.99086
+  S     CL 0.0063655  UCL 0.0132975  LCL 0
+  subgroup size 5  sigma_within 0.00677191  mean 3.00029  Pp 1.907  Ppk 1.894
+  assumptions  AD* 0.82  r1 -0.63  DAT001  DAT002
+shaft_mm  type I-MR  n 60  Cp 1.877  Cpk 0.617  NEL4 from 1 (run 26)  NEL4 from 26 (run 35)  NEL7 from 1 (run 60)  CAP002
+  I     CL 10.0201  UCL 10.0361  LCL 10.0042
+  MR    CL 0.00600988  UCL 0.0196343  LCL 0
+  subgroup size 1  sigma_within 0.0053279  mean 10.0201  Pp 3.117  Ppk 1.024
+  assumptions  AD* 3.37  r1 -0.86  DAT001  DAT002
+length_mm  type I-MR  n 60  Cp 2.032  Cpk 2.031  NEL4 from 1 (run 26)  NEL4 from 26 (run 35)  NEL7 from 1 (run 60)
+  I     CL 99.9976  UCL 100.244  LCL 99.7515
+  MR    CL 0.0925244  UCL 0.302277  LCL 0
+  subgroup size 1  sigma_within 0.0820252  mean 100  Pp 3.657  Ppk 3.655
+  assumptions  AD* 2.43  r1 -0.85  DAT001  DAT002
+rejected lines: 4

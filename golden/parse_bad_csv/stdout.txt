@@ -1,0 +1,4 @@
+format csv  records 10  rejected 11
+  a  9
+  a,b  1
+wrote records.csv

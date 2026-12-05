@@ -1,0 +1,4 @@
+timestamp,machine,characteristic,subgroup,value
+2026-11-10T06:00:09,1e+20,a,,2.0
+2026-11-10T06:00:10,M,b,4,12.0
+2026-11-10T06:00:12,M,b,,1.5e+300

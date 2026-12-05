@@ -1,0 +1,17 @@
+[package]
+name = "machine-log-toolkit-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Rust port of machine-log-toolkit: machine log parser, control charts, Western Electric and Nelson rules, Cp/Cpk"
+publish = false
+
+[lib]
+name = "mlt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "mlt"
+path = "src/main.rs"
+
+[dependencies]

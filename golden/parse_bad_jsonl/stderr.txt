@@ -1,0 +1,8 @@
+line 1: LOG002 value True is not a number
+line 2: LOG003 timestamp 5 is not ISO 8601
+line 3: LOG004 subgroup 0 is not a positive integer
+line 4: LOG004 line is not a JSON object
+line 5: LOG004 line is not valid JSON
+line 6: LOG002 value nan is not finite
+line 7: LOG002 value [1, 'x'] is not a number
+line 10: LOG001 field 'value' missing

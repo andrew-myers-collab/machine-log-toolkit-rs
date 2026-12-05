@@ -1,0 +1,5 @@
+format csv  records 380  rejected 4
+  bore_mm  60
+  wall_mm  200
+  shaft_mm  60
+  length_mm  60

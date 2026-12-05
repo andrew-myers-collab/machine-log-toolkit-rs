@@ -1,0 +1,5 @@
+length_mm  type I-MR  n 60  Cp 2.032  Cpk 2.031  OK
+  I     CL 99.9976  UCL 100.244  LCL 99.7515
+  MR    CL 0.0925244  UCL 0.302277  LCL 0
+  subgroup size 1  sigma_within 0.0820252  mean 100  Pp 3.657  Ppk 3.655
+rejected lines: 0

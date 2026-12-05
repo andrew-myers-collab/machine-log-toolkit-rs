@@ -1,0 +1,293 @@
+{
+  "schema": "mlt-capability/1",
+  "source": "presses.csv",
+  "baseline": 25,
+  "characteristics": [
+    {
+      "name": "bore_mm",
+      "type": "imr",
+      "subgroup_size": 1,
+      "n": 60,
+      "limits": {
+        "x": {
+          "cl": 11.99992608,
+          "ucl": 12.012215751985815,
+          "lcl": 11.987636408014184
+        },
+        "r": {
+          "cl": 0.0046209166666665675,
+          "ucl": 0.015096534749999675,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.004096557328605113,
+      "spec": {
+        "lsl": 11.98,
+        "usl": 12.02,
+        "target": 12.0
+      },
+      "capability": {
+        "mean": 12.000918383333333,
+        "cp": 1.6273827343059637,
+        "cpk": 1.552654675298898,
+        "pp": 1.7331119190644848,
+        "ppk": 1.6535288640009607
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL4",
+          "first_index": 1,
+          "run_length": 26,
+          "side": null
+        },
+        {
+          "rule": "NEL7",
+          "first_index": 1,
+          "run_length": 29,
+          "side": null
+        },
+        {
+          "rule": "WE1",
+          "index": 30,
+          "side": "upper"
+        },
+        {
+          "rule": "NEL1",
+          "index": 30,
+          "side": "upper"
+        },
+        {
+          "rule": "WE2",
+          "index": 37,
+          "side": "upper"
+        },
+        {
+          "rule": "NEL5",
+          "index": 37,
+          "side": "upper"
+        },
+        {
+          "rule": "WE3",
+          "index": 44,
+          "side": "upper"
+        },
+        {
+          "rule": "NEL6",
+          "index": 44,
+          "side": "upper"
+        },
+        {
+          "rule": "NEL7",
+          "first_index": 45,
+          "run_length": 16,
+          "side": null
+        },
+        {
+          "rule": "WE4",
+          "first_index": 50,
+          "run_length": 8,
+          "side": "lower"
+        }
+      ],
+      "assumptions": {
+        "ad_star": 2.530454577059808,
+        "r1": 0.15660897153494371,
+        "flags": [
+          "DAT001"
+        ]
+      }
+    },
+    {
+      "name": "wall_mm",
+      "type": "xbar-s",
+      "subgroup_size": 5,
+      "n": 40,
+      "limits": {
+        "x": {
+          "cl": 2.999945664,
+          "ucl": 3.0090311353035104,
+          "lcl": 2.99086019269649
+        },
+        "s": {
+          "cl": 0.006365498356626168,
+          "ucl": 0.013297512499761606,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.006771910480757371,
+      "spec": {
+        "lsl": 2.96,
+        "usl": 3.04,
+        "target": 3.0
+      },
+      "capability": {
+        "mean": 3.000290495,
+        "cp": 1.968917541249326,
+        "cpk": 1.9546185237207063,
+        "pp": 1.9074520852849455,
+        "ppk": 1.8935994529470848
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL4",
+          "first_index": 1,
+          "run_length": 26,
+          "side": null
+        },
+        {
+          "rule": "NEL4",
+          "first_index": 26,
+          "run_length": 15,
+          "side": null
+        },
+        {
+          "rule": "WE1",
+          "index": 30,
+          "side": "upper"
+        },
+        {
+          "rule": "NEL1",
+          "index": 30,
+          "side": "upper"
+        },
+        {
+          "rule": "WE1S",
+          "index": 35,
+          "side": null
+        }
+      ],
+      "assumptions": {
+        "ad_star": 0.8199220897977324,
+        "r1": -0.6315864040485253,
+        "flags": [
+          "DAT001",
+          "DAT002"
+        ]
+      }
+    },
+    {
+      "name": "shaft_mm",
+      "type": "imr",
+      "subgroup_size": 1,
+      "n": 60,
+      "limits": {
+        "x": {
+          "cl": 10.020138359999999,
+          "ucl": 10.036122070106382,
+          "lcl": 10.004154649893616
+        },
+        "r": {
+          "cl": 0.006009875000000016,
+          "ucl": 0.019634261625000052,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.005327903368794341,
+      "spec": {
+        "lsl": 9.97,
+        "usl": 10.03,
+        "target": 10.0
+      },
+      "capability": {
+        "mean": 10.020140833333333,
+        "cp": 1.8769109174483212,
+        "cpk": 0.6168259184536599,
+        "pp": 3.1166255487520362,
+        "ppk": 1.0242443574246236
+      },
+      "flags": [
+        "CAP002"
+      ],
+      "rule_hits": [
+        {
+          "rule": "NEL4",
+          "first_index": 1,
+          "run_length": 26,
+          "side": null
+        },
+        {
+          "rule": "NEL7",
+          "first_index": 1,
+          "run_length": 60,
+          "side": null
+        },
+        {
+          "rule": "NEL4",
+          "first_index": 26,
+          "run_length": 35,
+          "side": null
+        }
+      ],
+      "assumptions": {
+        "ad_star": 3.372692780622683,
+        "r1": -0.8595109577650125,
+        "flags": [
+          "DAT001",
+          "DAT002"
+        ]
+      }
+    },
+    {
+      "name": "length_mm",
+      "type": "imr",
+      "subgroup_size": 1,
+      "n": 60,
+      "limits": {
+        "x": {
+          "cl": 99.99760388,
+          "ucl": 100.24367934542553,
+          "lcl": 99.75152841457447
+        },
+        "r": {
+          "cl": 0.09252437499999822,
+          "ucl": 0.30227713312499416,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.0820251551418424,
+      "spec": {
+        "lsl": 99.5,
+        "usl": 100.5,
+        "target": 100.0
+      },
+      "capability": {
+        "mean": 100.00022201666667,
+        "cp": 2.0318970001148733,
+        "cpk": 2.0309947701169135,
+        "pp": 3.6570472940483567,
+        "ppk": 3.6554234431482064
+      },
+      "flags": [],
+      "rule_hits": [
+        {
+          "rule": "NEL4",
+          "first_index": 1,
+          "run_length": 26,
+          "side": null
+        },
+        {
+          "rule": "NEL7",
+          "first_index": 1,
+          "run_length": 60,
+          "side": null
+        },
+        {
+          "rule": "NEL4",
+          "first_index": 26,
+          "run_length": 35,
+          "side": null
+        }
+      ],
+      "assumptions": {
+        "ad_star": 2.4283211007812584,
+        "r1": -0.8475087891179832,
+        "flags": [
+          "DAT001",
+          "DAT002"
+        ]
+      }
+    }
+  ]
+}

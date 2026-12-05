@@ -1,0 +1,4 @@
+line 13: LOG001 field 'value' missing
+line 301: LOG002 value 'NaN' is not finite
+line 321: LOG003 timestamp '10/11/2026' is not ISO 8601
+line 332: LOG005 duplicate of machine M04, length_mm, 2026-11-10T14:06:00

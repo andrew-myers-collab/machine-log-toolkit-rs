@@ -1,0 +1,40 @@
+{
+  "schema": "mlt-capability/1",
+  "source": "clean_length.csv",
+  "baseline": 25,
+  "characteristics": [
+    {
+      "name": "length_mm",
+      "type": "imr",
+      "subgroup_size": 1,
+      "n": 60,
+      "limits": {
+        "x": {
+          "cl": 99.99760388,
+          "ucl": 100.24367934542553,
+          "lcl": 99.75152841457447
+        },
+        "r": {
+          "cl": 0.09252437499999822,
+          "ucl": 0.30227713312499416,
+          "lcl": 0.0
+        }
+      },
+      "sigma_within": 0.0820251551418424,
+      "spec": {
+        "lsl": 99.5,
+        "usl": 100.5,
+        "target": 100.0
+      },
+      "capability": {
+        "mean": 100.00022201666667,
+        "cp": 2.0318970001148733,
+        "cpk": 2.0309947701169135,
+        "pp": 3.6570472940483567,
+        "ppk": 3.6554234431482064
+      },
+      "flags": [],
+      "rule_hits": []
+    }
+  ]
+}
