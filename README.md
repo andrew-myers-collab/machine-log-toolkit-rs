@@ -1,5 +1,7 @@
 # machine-log-toolkit-rs
 
+[![ci](https://github.com/andrew-myers-collab/machine-log-toolkit-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/machine-log-toolkit-rs/actions/workflows/ci.yml)
+
 A Rust port of `machine-log-toolkit` (Python). Same rules, same rule IDs, same rounding, same exit codes,
 and the same results on the same synthetic data. Standard library only, no crates.
 
